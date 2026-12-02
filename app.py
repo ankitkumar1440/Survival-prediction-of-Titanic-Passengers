@@ -1,7 +1,3 @@
-import tensorflow as tf
-
-tf.config.set_visible_devices([], 'GPU')
-
 import streamlit as st
 import pandas as pd
 from tensorflow.keras.models import load_model
